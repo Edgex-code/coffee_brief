@@ -1,20 +1,20 @@
 [
   {
     "id": "1",
-    "title": "AI rout drags S&P 500 and Dow into correction; Nasdaq suffers worst week since 2020",
-    "content": "An AI-led sell-off deepened on Friday, with the S&P 500 falling about 3.7% to 6,910.39, more than 10% below its October record and its seventh straight loss. The index lost roughly **8.6%** on the week, its worst since April 2025, while the Nasdaq dropped about 10% and erased its 2026 gains. Anthropic's record IPO debut on Thursday failed to revive sentiment.\n\nThe VIX jumped to about **35.9**, its highest close since March, as the SOX semiconductor index fell 10.7% on the day. Contagion was global: the STOXX 600 lost about 5.8% on the week and the Nikkei roughly 7.7%. Haven flows pulled the 10-year UST yield down to around **4.95%** and lifted the JPY, though futures still price a December Fed hike at roughly 90%.",
-    "date": "20 November 2026"
+    "title": "Huang's return to Nvidia sparks AI rebound; S&P 500 posts best week since April 2025",
+    "content": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 12 days after accepting his resignation. The shares closed up **31.5%** at $165.05, adding roughly $950bn in market value, the largest one-day gain on record and about double Microsoft's previous high. The stock had fallen about 41% from late October to the prior Friday's close.\n\nThe rebound broadened across chips and AI names. The S&P 500 rose 1.6% in Friday's holiday-shortened session to **7,297.49**, gaining **5.6%** on the week after an 8.6% slump the week before, while the Nasdaq climbed about 6.7%. The 10-year UST yield ended near 4.93% after an eight-session decline. Strategists remain split on whether the bounce marks a durable bottom, with the Nasdaq 100 still in correction territory.",
+    "date": "27 November 2026"
   },
   {
     "id": "2",
-    "title": "Nvidia sinks about 14% as SEC accounting probe overshadows record quarter",
-    "content": "Nvidia reported fiscal Q3 revenue of about $115.8bn on 18 November, up roughly 103% year on year and ahead of consensus near $108.8bn, and guided Q4 to around $130bn. Shares initially rose after hours, but gains faded amid leadership uncertainty under interim CEO Colette Kress. On 20 November, Reuters reported that SEC enforcement staff were examining potential accounting issues, including changes to revenue reporting and AI financing deals.\n\nThe stock fell about **14%** on Friday to roughly **$125.53**, taking its weekly loss to around **23%**, its worst week since October 2008. As the AI bellwether, its slide dragged chipmakers lower from Wall Street to Tokyo and Seoul. Reuters noted that investigations are not evidence of wrongdoing and many close without enforcement action.",
-    "date": "20 November 2026"
+    "title": "Brent books first weekly gain of November as Hormuz mine strikes and Houthi attacks mount",
+    "content": "Oil reversed early-week weakness as supply risks in the Gulf intensified. Iran's Revolutionary Guards said tankers had struck naval mines in the Strait of Hormuz, despite US escorts, while Houthi forces claimed attacks on Saudi energy sites; a projectile hit Aramco's Jazan refinery on Thursday. Washington widened sanctions on Iran-linked oil networks and said it disabled a vessel attempting to run its blockade.\n\nBrent settled near **$95/bbl** on Friday, up roughly **3%** on the week and its first weekly rise this month, after trading around $90 on 24 November, its lowest since late August. WTI ended near **$83/bbl**. Prices remain about 20% below October's wartime peak, as expectations of a supply surplus temper gains, but analysts warn renewed shipping attacks could keep inflation risks, and central-bank hawkishness, elevated.",
+    "date": "27 November 2026"
   },
   {
     "id": "3",
-    "title": "UK CPI rises to 3.6% but softer services trim BoE December hike bets; gilts rally",
-    "content": "UK CPI inflation rose to 3.6% in the 12 months to October from 3.5% in September, the ONS said, a one-year high driven mainly by fuel and an earlier tobacco duty rise. The print was slightly below the BoE's 3.7% forecast. Core CPI held at 2.8%, while services inflation stayed at 3.7%, under the Reuters poll forecast of 3.8%.\n\nMarkets trimmed the implied probability of a December BoE hike to about 80% from roughly 90% before the release. The 10-year gilt yield fell about **8–10bp** to near **5.29%**, while sterling slipped around 0.4% to about **$1.31**, a multi-week low. The MPC announces its decision on 17 December, a day after November CPI is published.",
-    "date": "18 November 2026"
+    "title": "Softer French and Spanish CPI ease pressure on ECB ahead of expected December hike",
+    "content": "Inflation in France and Spain slowed more than expected in November, offering the ECB some relief before its 17 December meeting. France's EU-harmonised CPI eased to **3.2%** from 3.7%, below a 3.6% consensus, while Spain's fell to **4.1%** from 4.9%, against forecasts of 4.7%. Euro area CPI hit 4.0% in October, and the November flash estimate is due on 1 December.\n\nMarkets still fully price a December ECB hike, which would take the deposit rate to **2.75%**, but the softer prints reduced bets on a second move in early 2027. Euro area flash PMI held steady in November, with lower oil prices helping to temper price pressures. That contrasts with the Fed, where October minutes showed almost all officials expect further hikes, keeping a December move fully priced.",
+    "date": "27 November 2026"
   }
 ]
