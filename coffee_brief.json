@@ -1,20 +1,20 @@
 [
   {
     "id": "1",
-    "title": "AI rout drags S&P 500 and Dow into correction; Nasdaq suffers worst week since 2020",
-    "content": "An AI-led sell-off deepened on Friday, with the S&P 500 falling about 3.7% to 6,910.39, more than 10% below its October record and its seventh straight loss. The index lost roughly **8.6%** on the week, its worst since April 2025, while the Nasdaq dropped about 10% and erased its 2026 gains. Anthropic's record IPO debut on Thursday failed to revive sentiment.\n\nThe VIX jumped to about **35.9**, its highest close since March, as the SOX semiconductor index fell 10.7% on the day. Contagion was global: the STOXX 600 lost about 5.8% on the week and the Nikkei roughly 7.7%. Haven flows pulled the 10-year UST yield down to around **4.95%** and lifted the JPY, though futures still price a December Fed hike at roughly 90%.",
-    "date": "20 November 2026"
+    "title": "OpenAI revenue miss and Nvidia filing delay spark AI sell-off; Nasdaq falls 2.4%",
+    "content": "US equities fell sharply on Friday after The Wall Street Journal reported that OpenAI's annualised revenue was about $50bn at end-November, roughly 20% below its internal Q4 target and little changed since September. Sentiment was hit further by reports that Nvidia would delay its 10-Q filing. A source close to OpenAI said broader trends remained strong, and the company said its enterprise run rate doubled in Q3.\n\nThe Nasdaq fell **2.37%** and the S&P 500 lost **1.47%** to 7,297, leaving it roughly flat on the week. Nvidia dropped about **8%**, AMD and Broadcom around 8% and Arm about 10%, with chip stocks also lower globally. As OpenAI has compute commitments of around $750bn through 2030, the report revives doubts over returns on AI capex.",
+    "date": "4 December 2026"
   },
   {
     "id": "2",
-    "title": "Nvidia sinks about 14% as SEC accounting probe overshadows record quarter",
-    "content": "Nvidia reported fiscal Q3 revenue of about $115.8bn on 18 November, up roughly 103% year on year and ahead of consensus near $108.8bn, and guided Q4 to around $130bn. Shares initially rose after hours, but gains faded amid leadership uncertainty under interim CEO Colette Kress. On 20 November, Reuters reported that SEC enforcement staff were examining potential accounting issues, including changes to revenue reporting and AI financing deals.\n\nThe stock fell about **14%** on Friday to roughly **$125.53**, taking its weekly loss to around **23%**, its worst week since October 2008. As the AI bellwether, its slide dragged chipmakers lower from Wall Street to Tokyo and Seoul. Reuters noted that investigations are not evidence of wrongdoing and many close without enforcement action.",
-    "date": "20 November 2026"
+    "title": "US payrolls unexpectedly fall in November; UST yields and USD slip ahead of Fed",
+    "content": "US nonfarm payrolls fell by 6,000 in November, according to the BLS, against consensus forecasts for gains of roughly 80,000 to 90,000. September and October were revised down by a combined 78,000. The unemployment rate dipped to 4.0%, partly because the labour force shrank, while average hourly earnings rose 0.2% m/m and 3.0% y/y.\n\nUST yields fell, with the 10-year down about 6bp to roughly **5.02%** and the 2-year down around 5bp to near **4.80%**. The DXY slipped about **0.2%**, threatening what had been on course to be a sixth straight weekly gain. Futures still price a 25bp Fed hike at the 8–9 December meeting with roughly 90% probability, but traders pared bets on further tightening in 2027.",
+    "date": "4 December 2026"
   },
   {
     "id": "3",
-    "title": "UK CPI rises to 3.6% but softer services trim BoE December hike bets; gilts rally",
-    "content": "UK CPI inflation rose to 3.6% in the 12 months to October from 3.5% in September, the ONS said, a one-year high driven mainly by fuel and an earlier tobacco duty rise. The print was slightly below the BoE's 3.7% forecast. Core CPI held at 2.8%, while services inflation stayed at 3.7%, under the Reuters poll forecast of 3.8%.\n\nMarkets trimmed the implied probability of a December BoE hike to about 80% from roughly 90% before the release. The 10-year gilt yield fell about **8–10bp** to near **5.29%**, while sterling slipped around 0.4% to about **$1.31**, a multi-week low. The MPC announces its decision on 17 December, a day after November CPI is published.",
-    "date": "18 November 2026"
+    "title": "Euro area inflation eases to 3.7% but ECB still expected to hike in December",
+    "content": "Eurostat's flash estimate showed euro area inflation easing to **3.7%** y/y in November from 4.0% in October, the first decline since June and below forecasts of about 3.9%. Core inflation slowed to **2.4%** from 2.6% and services eased to 3.1%. Energy inflation dropped to 18.1% from 21.0%, though it remains the main driver of price pressures.\n\nThe softer print is unlikely to derail the ECB. Economists cited by the FT still expect a 25bp hike on 17 December, taking the policy rate to **2.75%**, with most seeing it as the final move of the cycle, although money markets continue to price further increases in 2027. The decision lands in a crowded week alongside the BoE, with the BoJ also weighing a hike on 17–18 December.",
+    "date": "1 December 2026"
   }
 ]
