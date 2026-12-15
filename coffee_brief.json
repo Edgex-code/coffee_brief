@@ -1,20 +1,20 @@
 [
   {
     "id": "1",
-    "title": "Fed hikes to 4.00–4.25% and signals two more increases in 2027; curve flattens",
-    "content": "The Federal Reserve raised its policy rate by 25bp to a target range of 4.00–4.25% on Wednesday, its second hike of 2026, in a unanimous decision. The hike was expected, but the updated dot plot surprised markets by pencilling in a further 50bp of tightening in 2027. Chair Kevin Warsh said inflation \"has been elevated\" and rejected suggestions the Fed was behind the curve, despite public pressure from President Trump for cuts.\n\nThe S&P 500 closed flat at **7,258** after falling about 1.4% intraday. The 10-year UST yield fell roughly **7bp** to about 4.92–4.94%, and the 2s10s spread narrowed to about **13bp**, its flattest since December 2024. The DXY hit a 52-week high after the statement before reversing to close slightly lower.",
-    "date": "9 December 2026"
+    "title": "AI financing jitters push S&P 500 back into correction; sell-off spreads to Asian chips",
+    "content": "US equities extended last week's AI-led sell-off on Monday, with the S&P 500 erasing an early gain of nearly 1% to close down **1.2%** at 6,984.58, back in correction territory more than 10% below its October record. Renewed doubts over how AI capex will be financed, after Nscale paused its West Virginia data centre while it seeks funding, combined with worries about further Fed hikes. Banks were a heavy drag, with JPMorgan down about 2%.\n\nInvestors rotated into USTs, and the 10-year yield fell about **5bp** to roughly 4.85%, down from above 5% earlier in the month. The selling spread to Asia on Tuesday, where the Kospi dropped **2.4%** and briefly broke below 5,000 as SK Hynix and Samsung slid, despite Oracle's stronger-than-expected quarterly results.",
+    "date": "14 December 2026"
   },
   {
     "id": "2",
-    "title": "AI financing fears and sticky CPI drive worst US equity sell-off since November",
-    "content": "US equities slumped on Thursday after Nvidia-backed Nscale paused construction of its West Virginia data centre campus, linked to a large Anthropic compute deal, while it seeks project financing. Nvidia's delayed 10-Q also warned that its neocloud partners face delays in raising capital. November CPI showed headline inflation steady at 3.7% y/y and core rising to 2.9%, adding to concerns after the Fed's hawkish hike.\n\nThe Dow fell about 1,586 points, or **3.1%**, the S&P 500 dropped **2.9%** to 7,047 and the Nasdaq lost about 3%. Nvidia fell more than 5% and AMD nearly 7%, with neocloud stocks hit harder. Despite a modest Friday rebound, the S&P 500 ended the week down about **3.2%**, as doubts over debt-funded AI capex continue to weigh on risk appetite.",
-    "date": "10 December 2026"
+    "title": "UK unemployment rises to 4.7% and real pay stalls, clouding BoE hike call",
+    "content": "ONS data showed UK unemployment rose to 4.7% in the three months to October, from 4.6% and above expectations of no change. Regular pay growth slowed to 3.4% y/y, leaving real pay flat for the first time since June 2023, while payrolled employees fell by 57,000 over the year. The ONS flagged a payroll data issue that may have understated wage growth by about 0.2pp.\n\nSterling briefly fell to about **$1.28**, reportedly its weakest since April 2025, before recovering slightly, and the 2-year gilt yield slipped about 2bp to **4.68%**. Markets still lean towards a 25bp BoE hike to 4.25% on 17 December, though estimates of the probability range from about 70% to 86%, and some analysts see it as the final move of the cycle. November CPI on 16 December is the next key test.",
+    "date": "15 December 2026"
   },
   {
     "id": "3",
-    "title": "Brent drops 6% to lowest since August on Iran war vote and Israeli leadership change",
-    "content": "Oil prices tumbled on Friday after the US House voted 213–208 for a war powers resolution directing an end to US involvement in the Iran war unless Congress authorises further action, while Benjamin Netanyahu's replacement by Gadi Eisenkot as Israel's prime minister eased fears of supply disruption. Analysts called the House vote largely symbolic, as the Senate rejected a similar measure in November. A larger-than-expected 2.4m bbl build in US crude inventories added pressure.\n\nBrent settled down about **6%** at **$84.77/bbl**, its lowest close since August, with WTI near $77. Both benchmarks fell more than **7%** on the week, a second weekly decline. Airline stocks rallied on lower fuel costs, though analysts cautioned that flows through the Strait of Hormuz may not normalise quickly.",
-    "date": "11 December 2026"
+    "title": "China's November data miss across the board as domestic demand stalls",
+    "content": "China's November activity data missed forecasts across the board. Industrial output grew 4.6% y/y, slowing from 4.8% in October and below the 5% Reuters poll forecast, while retail sales rose just 0.5% against expectations of 0.7%, dragged by a 20.5% slump in auto sales. Fixed-asset investment fell 8.9% in January–November and property investment slid about 22%, even as exports jumped roughly 30% y/y.\n\nHong Kong's Hang Seng fell about **1%**, led by tech and biopharma, while mainland shares were steadier, with the CSI 300 down **0.3%**. The yuan was little moved, supported by China's large trade surplus. The widening gap between export strength and weak domestic demand is likely to intensify calls for more consumer and property support in early 2027.",
+    "date": "15 December 2026"
   }
 ]
